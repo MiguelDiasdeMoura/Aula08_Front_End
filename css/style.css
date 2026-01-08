@@ -1,0 +1,15 @@
+.container{
+    background-color: aliceblue;
+}
+
+.box{
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid aliceblue;
+    height: 100%;
+}
+
+.box h5{
+    margin-top: 10px;
+}
